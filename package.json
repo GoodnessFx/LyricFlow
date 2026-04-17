@@ -1,0 +1,28 @@
+{
+  "name": "lyricflow",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.12",
+    "audic": "^3.0.2",
+    "chalk": "^4.1.2",
+    "express": "^5.2.1",
+    "ffmpeg-static": "^5.3.0",
+    "play-dl": "^1.9.7",
+    "play-sound": "^1.1.6",
+    "sound-play": "^1.1.0",
+    "ws": "^8.20.0",
+    "yt-dlp-exec": "^1.0.2",
+    "yt-dlp-wrap": "^2.3.12",
+    "yt-search": "^2.13.1"
+  },
+  "type": "module"
+}

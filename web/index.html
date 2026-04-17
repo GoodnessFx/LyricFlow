@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LyricFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background-color: #030303;
+      color: white;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    canvas {
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 0;
+      filter: blur(4px) saturate(1.5);
+      opacity: 0.8;
+    }
+    #lyrics-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .lyric-line {
+      position: absolute;
+      width: 80%;
+      text-align: center;
+      opacity: 0;
+      transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+      transform: translateY(50px) scale(0.9);
+      filter: blur(10px);
+      will-change: transform, opacity, filter;
+    }
+    .lyric-current {
+      opacity: 1;
+      font-size: 4.5vw;
+      font-weight: 700;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+      color: #ffffff;
+      text-shadow: 0 4px 30px rgba(255, 255, 255, 0.3);
+      letter-spacing: -0.02em;
+    }
+    .lyric-past-1 {
+      opacity: 0.4;
+      font-size: 3vw;
+      font-weight: 500;
+      transform: translateY(-12vh) scale(0.95);
+      filter: blur(3px);
+      color: #b0b0b0;
+    }
+    .lyric-past-2 {
+      opacity: 0.15;
+      font-size: 2vw;
+      font-weight: 300;
+      transform: translateY(-22vh) scale(0.9);
+      filter: blur(6px);
+      color: #808080;
+    }
+    .lyric-future-1 {
+      opacity: 0.4;
+      font-size: 3vw;
+      font-weight: 500;
+      transform: translateY(12vh) scale(0.95);
+      filter: blur(3px);
+      color: #b0b0b0;
+    }
+    .lyric-future-2 {
+      opacity: 0.15;
+      font-size: 2vw;
+      font-weight: 300;
+      transform: translateY(22vh) scale(0.9);
+      filter: blur(6px);
+      color: #808080;
+    }
+  </style>
+</head>
+<body>
+  <div id="lyrics-container"></div>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

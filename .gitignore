@@ -1,0 +1,9 @@
+node_modules/
+temp/
+yt-dlp
+yt-dlp.exe
+*.mp3
+*.m4a
+*.lrc
+.env
+.DS_Store
